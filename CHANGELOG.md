@@ -2,6 +2,7 @@ Table of Contents
 =================
 
 * [Swoole 6.3](#swoole-63)
+   * [6.3.0](#630)
    * [6.3.0-rc2](#630-rc2)
    * [6.3.0-rc1](#630-rc1)
 * [Swoole 6.2](#swoole-62)
@@ -108,6 +109,17 @@ Table of Contents
    * [4.3.6](#436)
 
 # Swoole 6.3
+
+## 6.3.0
+
+The first stable release of the 6.3 series. See [6.3.0-rc1](#630-rc1) and [6.3.0-rc2](#630-rc2) for what changed since
+the 6.2 images, including the changes that are not backward compatible.
+
+### Changed
+- Upgrade _Composer_ from 2.11.2 to 2.11.3.
+
+PHP extension _igbinary_ is still 3.2.16 for PHP 8.4 and below, and **3.2.17RC1 (a pre-release) for PHP 8.5**, since
+no stable release of it compiles on PHP 8.5 yet.
 
 ## 6.3.0-rc2
 
