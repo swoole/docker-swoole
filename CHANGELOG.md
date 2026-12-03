@@ -13,6 +13,7 @@ Table of Contents
    * [6.2.1](#621)
    * [6.2.0](#620)
 * [Swoole 6.1](#swoole-61)
+   * [6.1.14](#6114)
    * [6.1.13](#6113)
    * [6.1.12](#6112)
    * [6.1.11](#6111)
@@ -238,6 +239,11 @@ Table of Contents
 - Upgrade _Composer_ from 2.9.5 to 2.9.7.
 
 # Swoole 6.1
+
+## 6.1.14
+
+### Changed
+- Upgrade _Composer_ from 2.11.2 to 2.11.3.
 
 ## 6.1.13
 
