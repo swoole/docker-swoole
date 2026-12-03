@@ -2,6 +2,7 @@ Table of Contents
 =================
 
 * [Swoole 6.2](#swoole-62)
+   * [6.2.7](#627)
    * [6.2.6](#626)
    * [6.2.5](#625)
    * [6.2.4](#624)
@@ -100,6 +101,11 @@ Table of Contents
    * [4.3.6](#436)
 
 # Swoole 6.2
+
+## 6.2.7
+
+### Changed
+- Upgrade _Composer_ from 2.11.2 to 2.11.3.
 
 ## 6.2.6
 
