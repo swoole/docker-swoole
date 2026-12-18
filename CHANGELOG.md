@@ -105,7 +105,7 @@ Table of Contents
 ## 6.2.7
 
 ### Changed
-- Upgrade _Composer_ from 2.11.2 to 2.11.3.
+- Upgrade _Composer_ from 2.11.2 to 2.11.4.
 
 ## 6.2.6
 

@@ -1,4 +1,4 @@
-FROM php:8.4.28-zts
+FROM php:8.4.29-zts
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV TERM=xterm-color
@@ -6,7 +6,7 @@ ENV TERM=xterm-color
 ARG DEV_MODE
 ENV DEV_MODE=$DEV_MODE
 
-COPY --from=composer:2.11.3 /usr/bin/composer /usr/bin/
+COPY --from=composer:2.11.4 /usr/bin/composer /usr/bin/
 COPY ./rootfilesystem/ /
 
 RUN \
