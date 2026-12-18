@@ -113,6 +113,9 @@ Table of Contents
 
 ## 6.3.1
 
+### Changed
+- Upgrade _Composer_ from 2.11.3 to 2.11.4.
+
 PHP extension _igbinary_ is still 3.2.16 for PHP 8.4 and below, and **3.2.17RC1 (a pre-release) for PHP 8.5**, since
 no stable release of it compiles on PHP 8.5 yet.
 

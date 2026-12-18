@@ -6,9 +6,9 @@ ADD --checksum=sha256:2d510e728789fd98d55b38ee71506c9a58c0b17bd125854f04939d1275
 ADD --checksum=sha256:91da821443db125282a6aea039f24588dd28ff5d71e8187f6ecc41165bceafbc https://pecl.php.net/get/igbinary-3.2.17RC1.tgz /igbinary.tgz
 ADD --checksum=sha256:0d5141f634bd1db6c1ddcda053d25ecf2c4fc1c395430d534fd3f8d51dd7f0b5 https://pecl.php.net/get/redis-6.3.0.tgz /redis.tgz
 
-FROM php:8.5.13-cli-alpine3.24
+FROM php:8.5.14-cli-alpine3.24
 
-COPY --from=composer:2.11.3 /usr/bin/composer /usr/bin/
+COPY --from=composer:2.11.4 /usr/bin/composer /usr/bin/
 
 RUN --mount=type=bind,from=sources,target=/tmp/sources \
     set -ex && \

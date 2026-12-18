@@ -3,13 +3,13 @@
 #
 status: "under development"
 php:
-  - "8.2.36"
-  - "8.3.37"
-  - "8.4.28"
-  - "8.5.13"
+  - "8.2.37"
+  - "8.3.38"
+  - "8.4.29"
+  - "8.5.14"
 image:
   composer:
-    version: "2.11.3"
+    version: "2.11.4"
   swoole:
     # SHA-256 checksum of https://github.com/swoole/swoole-src/archive/refs/tags/v6.3.1.tar.gz.
     sha256: "2d510e728789fd98d55b38ee71506c9a58c0b17bd125854f04939d1275cfdf81"
