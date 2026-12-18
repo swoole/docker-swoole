@@ -158,7 +158,7 @@ What to check in step 3 for a 6.3.x release:
   Look for a newer non-RC release (see `update-nightly-images` for why PECL's "stable" flag can't be trusted). Once one
   builds on every PHP version listed, pin it for all of them: drop `version_overrides`, and replace the `sha256` map
   with the new version's checksum. Do the same in `config/nightly.yml`. Until then, point out in the release notes
-  that PHP 8.5 images ship an igbinary release candidate — especially for 6.3.0 GA.
+  that PHP 8.5 images ship an igbinary release candidate, in each release's CHANGELOG entry.
 - **Order.** `igbinary` must stay listed before `redis`: the templates install PECL extensions in map order, and
   phpredis's `configure` needs igbinary's headers.
 - **Verification.** Besides `bin/test-image.sh`, which checks the serializer on 6.3.0+ images,
