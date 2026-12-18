@@ -4,12 +4,12 @@
 status: "under development"
 php:
   - "8.1.34"
-  - "8.2.36"
-  - "8.3.37"
-  - "8.4.28"
+  - "8.2.37"
+  - "8.3.38"
+  - "8.4.29"
 image:
   composer:
-    version: "2.11.3"
+    version: "2.11.4"
   php_extensions:
     redis:
       version: "6.3.0"

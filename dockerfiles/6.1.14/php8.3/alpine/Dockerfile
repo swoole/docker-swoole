@@ -1,6 +1,6 @@
-FROM php:8.3.37-cli-alpine3.24
+FROM php:8.3.38-cli-alpine3.24
 
-COPY --from=composer:2.11.3 /usr/bin/composer /usr/bin/
+COPY --from=composer:2.11.4 /usr/bin/composer /usr/bin/
 
 RUN \
     set -ex && \
