@@ -211,7 +211,7 @@ no stable release of it compiles on PHP 8.5 yet.
 ## 6.2.7
 
 ### Changed
-- Upgrade _Composer_ from 2.11.2 to 2.11.3.
+- Upgrade _Composer_ from 2.11.2 to 2.11.4.
 
 ## 6.2.6
 
@@ -270,7 +270,7 @@ no stable release of it compiles on PHP 8.5 yet.
 ## 6.1.14
 
 ### Changed
-- Upgrade _Composer_ from 2.11.2 to 2.11.3.
+- Upgrade _Composer_ from 2.11.2 to 2.11.4.
 
 ## 6.1.13
 
