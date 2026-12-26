@@ -17,6 +17,7 @@ Table of Contents
    * [6.2.1](#621)
    * [6.2.0](#620)
 * [Swoole 6.1](#swoole-61)
+   * [6.1.15](#6115)
    * [6.1.14](#6114)
    * [6.1.13](#6113)
    * [6.1.12](#6112)
@@ -275,6 +276,11 @@ no stable release of it compiles on PHP 8.5 yet.
 - Upgrade _Composer_ from 2.9.5 to 2.9.7.
 
 # Swoole 6.1
+
+## 6.1.15
+
+### Changed
+- Upgrade _Swoole_ from 6.1.14 to 6.1.15.
 
 ## 6.1.14
 
