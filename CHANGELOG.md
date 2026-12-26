@@ -2,6 +2,7 @@ Table of Contents
 =================
 
 * [Swoole 6.2](#swoole-62)
+   * [6.2.8](#628)
    * [6.2.7](#627)
    * [6.2.6](#626)
    * [6.2.5](#625)
@@ -101,6 +102,11 @@ Table of Contents
    * [4.3.6](#436)
 
 # Swoole 6.2
+
+## 6.2.8
+
+### Changed
+- Upgrade _Swoole_ from 6.2.7 to 6.2.8.
 
 ## 6.2.7
 
